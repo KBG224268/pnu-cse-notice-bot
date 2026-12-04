@@ -1,5 +1,31 @@
 [
   {
+    "id": "https://cse.pusan.ac.kr/bbs/cse/2055/1490685/artclView.do?layout=unknown",
+    "title": "[재학생맞춤형고용서비스] 공모전 실전 스쿨 프로그램 신청 안내}",
+    "link": "https://cse.pusan.ac.kr/bbs/cse/2055/1490685/artclView.do?layout=unknown",
+    "published_at": "2026-12-04 15:42:23.583",
+    "relevance": "낮음",
+    "reason": "1학년이 아닌 특정 대상만 명시된 공지",
+    "target": "[재학생맞춤형고용서비스] 공모전 실전 스쿨 프로그램 신청 안내",
+    "action": "관심있는 학생들이 참여할 수 있도록 학과 게시판",
+    "deadline": "본문에서 명확히 찾지 못함",
+    "summary": "관심있는 학생들이 참여할 수 있도록 학과 게시판",
+    "body_loaded": true
+  },
+  {
+    "id": "https://cse.pusan.ac.kr/bbs/cse/2055/1490683/artclView.do?layout=unknown",
+    "title": "[대학생활원] 2027 대학생활원(부산) 콘도형 생활원 모집요강 공고}",
+    "link": "https://cse.pusan.ac.kr/bbs/cse/2055/1490683/artclView.do?layout=unknown",
+    "published_at": "2026-12-04 15:39:02.79",
+    "relevance": "보통",
+    "reason": "학부생 공통 가능성: 모집",
+    "target": "본문에서 명확히 찾지 못함",
+    "action": "지원서 작성",
+    "deadline": "본문에서 명확히 찾지 못함",
+    "summary": "지원서 작성",
+    "body_loaded": true
+  },
+  {
     "id": "https://cse.pusan.ac.kr/bbs/cse/2055/1490590/artclView.do?layout=unknown",
     "title": "[장학] [AI융합교육원] 2026학년도 첨단산업 인재양성 부트캠프 트랙 이수 신청 및 서류 안내}",
     "link": "https://cse.pusan.ac.kr/bbs/cse/2055/1490590/artclView.do?layout=unknown",
@@ -1271,32 +1297,6 @@
     "action": "를 위하여 기업 제출 수준의 자기소개서 작성을 지원하는 프로그램을 다음과 같이 운영하오니",
     "deadline": "[대학일자리] 금정구 지역청년 대상 자기소개서 완성 실전반 신청 안내(~10/19)",
     "summary": "를 위하여 기업 제출 수준의 자기소개서 작성을 지원하는 프로그램을 다음과 같이 운영하오니 / [대학일자리] 금정구 지역청년 대상 자기소개서 완성 실전반 신청 안내(~10/19)",
-    "body_loaded": true
-  },
-  {
-    "id": "https://cse.pusan.ac.kr/bbs/cse/2055/1463820/artclView.do?layout=unknown",
-    "title": "[국립대육성] 2026 글로벌 AX-PBL 현장실증 공학교육 프로그램 신청 안내(~9/30)}",
-    "link": "https://cse.pusan.ac.kr/bbs/cse/2055/1463820/artclView.do?layout=unknown",
-    "published_at": "2026-09-22 10:58:36.483",
-    "relevance": "높음",
-    "reason": "학사·수업 핵심 표현: 증원",
-    "target": "참가대상 및 규모",
-    "action": "제출서류",
-    "deadline": "[국립대육성] 2026 글로벌 AX-PBL 현장실증 공학교육 프로그램 신청 안내(~9/30)",
-    "summary": "제출서류 / [국립대육성] 2026 글로벌 AX-PBL 현장실증 공학교육 프로그램 신청 안내(~9/30)",
-    "body_loaded": true
-  },
-  {
-    "id": "https://cse.pusan.ac.kr/bbs/cse/2055/1463569/artclView.do?layout=unknown",
-    "title": "강의실 예약 방법 알림}",
-    "link": "https://cse.pusan.ac.kr/bbs/cse/2055/1463569/artclView.do?layout=unknown",
-    "published_at": "2026-09-18 18:03:33.37",
-    "relevance": "보통",
-    "reason": "학부생 공통 가능성: 행사",
-    "target": "본문에서 명확히 찾지 못함",
-    "action": "* 예약시스템 사용 개시: 2026. 9. 18(금)부터 (단, 금일까지 신청한 내역은 예약시스템에 기입력되어 있으니 확인할 것)",
-    "deadline": "* 예약시스템 사용 개시: 2026. 9. 18(금)부터 (단, 금일까지 신청한 내역은 예약시스템에 기입력되어 있으니 확인할 것)",
-    "summary": "* 예약시스템 사용 개시: 2026. 9. 18(금)부터 (단, 금일까지 신청한 내역은 예약시스템에 기입력되어 있으니 확인할 것)",
     "body_loaded": true
   }
 ]

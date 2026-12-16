@@ -1,5 +1,18 @@
 [
   {
+    "id": "https://cse.pusan.ac.kr/bbs/cse/2055/1494271/artclView.do?layout=unknown",
+    "title": "[장학] 2027년도 제14기 운해장학재단 장학생 신청 안내(~12/17 13시)}",
+    "link": "https://cse.pusan.ac.kr/bbs/cse/2055/1494271/artclView.do?layout=unknown",
+    "published_at": "2026-12-16 09:45:42.177",
+    "relevance": "낮음",
+    "reason": "1학년이 아닌 특정 대상만 명시된 공지",
+    "target": "추천대상",
+    "action": "학기 등록서류를 제출할 수 없는 복학생 및",
+    "deadline": "2차(12.18.(금) 9시까지) : 재단에서 요구하는 증빙서류 제출(운해장학생 신청안내문에 제출서류 안내되어있음)",
+    "summary": "학기 등록서류를 제출할 수 없는 복학생 및 / 2차(12.18.(금) 9시까지) : 재단에서 요구하는 증빙서류 제출(운해장학생 신청안내문에 제출서류 안내되어있음)",
+    "body_loaded": true
+  },
+  {
     "id": "https://cse.pusan.ac.kr/bbs/cse/2055/1494146/artclView.do?layout=unknown",
     "title": "[AI융합교육원] 2026년도 채용연계형 단기인턴십(㈜샌드버그) 참가 신청 모집}",
     "link": "https://cse.pusan.ac.kr/bbs/cse/2055/1494146/artclView.do?layout=unknown",
@@ -1284,19 +1297,6 @@
     "action": "- 학생역량지원시스템-비교과활동-나의비교과활동-참여프로그램-종료-교육확인증 발급",
     "deadline": "본문에서 명확히 찾지 못함",
     "summary": "- 학생역량지원시스템-비교과활동-나의비교과활동-참여프로그램-종료-교육확인증 발급",
-    "body_loaded": true
-  },
-  {
-    "id": "https://cse.pusan.ac.kr/bbs/cse/2055/1464381/artclView.do?layout=unknown",
-    "title": "[국립대육성] 2026 가장 일하고 싶은 지역기업TOP10 공모전 안내(~10/7)}",
-    "link": "https://cse.pusan.ac.kr/bbs/cse/2055/1464381/artclView.do?layout=unknown",
-    "published_at": "2026-09-29 10:26:53.38",
-    "relevance": "보통",
-    "reason": "학부생 공통 가능성: 재학생",
-    "target": "우리 대학 재학생의 지역기업 인식 개선부터 기업가치 재발견",
-    "action": "가지를 신청기간 내 이메일 제출",
-    "deadline": "본문에서 명확히 찾지 못함",
-    "summary": "가지를 신청기간 내 이메일 제출",
     "body_loaded": true
   }
 ]

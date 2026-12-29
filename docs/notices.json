@@ -1,5 +1,31 @@
 [
   {
+    "id": "https://ace.pusan.ac.kr/bbs/cse/2055/1495330/artclView.do?layout=unknown",
+    "title": "[AI융합교육원][창업캠프] AI Start Sprint Camp 2026 참가자 모집}",
+    "link": "https://ace.pusan.ac.kr/bbs/cse/2055/1495330/artclView.do?layout=unknown",
+    "published_at": "2026-12-29 17:27:38.3",
+    "relevance": "보통",
+    "reason": "학부생 공통 가능성: 학부 재학생, 재학생, 모집",
+    "target": "모집 대상",
+    "action": "참가신청서 작성 및 제출",
+    "deadline": "본문에서 명확히 찾지 못함",
+    "summary": "참가신청서 작성 및 제출",
+    "body_loaded": true
+  },
+  {
+    "id": "https://ace.pusan.ac.kr/bbs/cse/2055/1495276/artclView.do?layout=unknown",
+    "title": "[수업]대학원 공동수강교과목 학사과정 학점 인정 신청 안내(2026년2기)}",
+    "link": "https://ace.pusan.ac.kr/bbs/cse/2055/1495276/artclView.do?layout=unknown",
+    "published_at": "2026-12-29 14:27:24.237",
+    "relevance": "낮음",
+    "reason": "1학년이 아닌 특정 대상만 명시된 공지",
+    "target": "신청대상",
+    "action": "[수업]대학원 공동수강교과목 학사과정 학점 인정 신청 안내(2026년2기)",
+    "deadline": "본문에서 명확히 찾지 못함",
+    "summary": "[수업]대학원 공동수강교과목 학사과정 학점 인정 신청 안내(2026년2기)",
+    "body_loaded": true
+  },
+  {
     "id": "https://ace.pusan.ac.kr/bbs/cse/2055/1495186/artclView.do?layout=unknown",
     "title": "[AI융합교육원]부트캠프 참여학생 AI 아이디어 공모전 참가자 모집 안내}",
     "link": "https://ace.pusan.ac.kr/bbs/cse/2055/1495186/artclView.do?layout=unknown",
@@ -1271,32 +1297,6 @@
     "action": "※ 신청서류는 지정 양식 작성 및 서명 후 PDF 파일로 제출",
     "deadline": "본문에서 명확히 찾지 못함",
     "summary": "※ 신청서류는 지정 양식 작성 및 서명 후 PDF 파일로 제출",
-    "body_loaded": true
-  },
-  {
-    "id": "https://cse.pusan.ac.kr/bbs/cse/2055/1472303/artclView.do?layout=unknown",
-    "title": "[AI융합교육원] 2026학년도 2학기 현직자 특강 참가자 모집}",
-    "link": "https://cse.pusan.ac.kr/bbs/cse/2055/1472303/artclView.do?layout=unknown",
-    "published_at": "2026-11-10 09:54:53.237",
-    "relevance": "보통",
-    "reason": "학부생 공통 가능성: 특강, 모집",
-    "target": "O 참가대상: 부산대학교 정보컴퓨터공학부",
-    "action": "AI 분야에 관심 있는 학생 여러분의 많은 신청과 참여 바랍니다!",
-    "deadline": "신청기간: ~2026. 11. 19.(목) 23:00까지",
-    "summary": "AI 분야에 관심 있는 학생 여러분의 많은 신청과 참여 바랍니다! / 신청기간: ~2026. 11. 19.(목) 23:00까지",
-    "body_loaded": true
-  },
-  {
-    "id": "https://cse.pusan.ac.kr/bbs/cse/2055/1472190/artclView.do?layout=unknown",
-    "title": "[SK AX] SK AX 현직자 AI 기술특강 및 SK 채용·SKALA 설명회 참가자 모집}",
-    "link": "https://cse.pusan.ac.kr/bbs/cse/2055/1472190/artclView.do?layout=unknown",
-    "published_at": "2026-11-09 11:05:03.627",
-    "relevance": "보통",
-    "reason": "학부생 공통 가능성: 학부생, 특강, 설명회",
-    "target": "- 대상: (전 학년 학부생) 정보컴퓨터공학부, 의생명융합공학부 데이터사이언스전공, 산업공학과 우선 선발",
-    "action": "신청방법: 구글폼 작성(",
-    "deadline": "- 신청기간: 2026. 11. 9.(월)~11. 17.(화)",
-    "summary": "신청방법: 구글폼 작성( / - 신청기간: 2026. 11. 9.(월)~11. 17.(화)",
     "body_loaded": true
   }
 ]

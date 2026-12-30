@@ -1,5 +1,31 @@
 [
   {
+    "id": "https://ace.pusan.ac.kr/bbs/cse/2055/1495394/artclView.do?layout=unknown",
+    "title": "2027학년도 대학생활원(부산) 모집요강 공고}",
+    "link": "https://ace.pusan.ac.kr/bbs/cse/2055/1495394/artclView.do?layout=unknown",
+    "published_at": "2026-12-30 10:35:16.07",
+    "relevance": "보통",
+    "reason": "학부생 공통 가능성: 모집",
+    "target": "본문에서 명확히 찾지 못함",
+    "action": "원문 확인 필요",
+    "deadline": "본문에서 명확히 찾지 못함",
+    "summary": "fnctId=bbs,fnctNo=2055",
+    "body_loaded": true
+  },
+  {
+    "id": "https://ace.pusan.ac.kr/bbs/cse/2055/1495386/artclView.do?layout=unknown",
+    "title": "2027학년도 1학기 학자금 대출 기본계획 알림}",
+    "link": "https://ace.pusan.ac.kr/bbs/cse/2055/1495386/artclView.do?layout=unknown",
+    "published_at": "2026-12-30 10:01:46.277",
+    "relevance": "보통",
+    "reason": "학부생 공통 가능성: 학부생",
+    "target": "학부생과 대학원생의 등록금 부담 완화를 위해 학자금 대출 사업을 추진하고 있으며 「2027학년도 1학기 학자금 대출 기본 계획」을 붙임과 같이 안내합니다.",
+    "action": "학부생과 대학원생의 등록금 부담 완화를 위해 학자금 대출 사업을 추진하고 있으며 「2027학년도 1학기 학자금 대출 기본 계획」을 붙임과 같이 안내합니다.",
+    "deadline": "본문에서 명확히 찾지 못함",
+    "summary": "학부생과 대학원생의 등록금 부담 완화를 위해 학자금 대출 사업을 추진하고 있으며 「2027학년도 1학기 학자금 대출 기본 계획」을 붙임과 같이 안내합니다.",
+    "body_loaded": true
+  },
+  {
     "id": "https://ace.pusan.ac.kr/bbs/cse/2055/1495330/artclView.do?layout=unknown",
     "title": "[AI융합교육원][창업캠프] AI Start Sprint Camp 2026 참가자 모집}",
     "link": "https://ace.pusan.ac.kr/bbs/cse/2055/1495330/artclView.do?layout=unknown",
@@ -1271,32 +1297,6 @@
     "action": "년 지방 국립대학 전액 장학금 시행과 관련한 안내문을 붙임과 같이 배포하오니 국가장학금 신청 대상는 붙임 파일 확인 후 반드시 지정된 기간 내에 신청 바랍니다.",
     "deadline": "본문에서 명확히 찾지 못함",
     "summary": "년 지방 국립대학 전액 장학금 시행과 관련한 안내문을 붙임과 같이 배포하오니 국가장학금 신청 대상는 붙임 파일 확인 후 반드시 지정된 기간 내에 신청 바랍니다.",
-    "body_loaded": true
-  },
-  {
-    "id": "https://cse.pusan.ac.kr/bbs/cse/2055/1472983/artclView.do?layout=unknown",
-    "title": "[AI융합교육원] 2026학년도 겨울계절학기 「온디바이스 PBL」 교육과정 참여학생 추가모집 안내}",
-    "link": "https://cse.pusan.ac.kr/bbs/cse/2055/1472983/artclView.do?layout=unknown",
-    "published_at": "2026-11-13 15:06:14.723",
-    "relevance": "높음",
-    "reason": "학사·수업 핵심 표현: 수강신청, 성적, 장학",
-    "target": "교육 수료 학생 대상",
-    "action": "참여신청서 양식 작성 및 서명",
-    "deadline": "본문에서 명확히 찾지 못함",
-    "summary": "참여신청서 양식 작성 및 서명",
-    "body_loaded": true
-  },
-  {
-    "id": "https://cse.pusan.ac.kr/bbs/cse/2055/1472982/artclView.do?layout=unknown",
-    "title": "[AI융합교육원] 2026학년도 겨울계절학기 「생성형 AI PBL」 교육과정 참여학생 추가모집 안내}",
-    "link": "https://cse.pusan.ac.kr/bbs/cse/2055/1472982/artclView.do?layout=unknown",
-    "published_at": "2026-11-13 15:01:31.7",
-    "relevance": "높음",
-    "reason": "학사·수업 핵심 표현: 수강신청, 성적, 장학",
-    "target": "모집대상:",
-    "action": "※ 신청서류는 지정 양식 작성 및 서명 후 PDF 파일로 제출",
-    "deadline": "본문에서 명확히 찾지 못함",
-    "summary": "※ 신청서류는 지정 양식 작성 및 서명 후 PDF 파일로 제출",
     "body_loaded": true
   }
 ]

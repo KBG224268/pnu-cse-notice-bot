@@ -1,5 +1,18 @@
 [
   {
+    "id": "https://ace.pusan.ac.kr/bbs/cse/2055/1495517/artclView.do?layout=unknown",
+    "title": "[AI융합교육원] 2026학년도 인공지능(AI)분야 첨단산업 인재양성 부트캠프 초급형 트랙 이수 신청 및 교육과정 만족도조사 안내 (블루투스 스피커 증정)}",
+    "link": "https://ace.pusan.ac.kr/bbs/cse/2055/1495517/artclView.do?layout=unknown",
+    "published_at": "2026-12-31 10:17:42.287",
+    "relevance": "높음",
+    "reason": "학사·수업 핵심 표현: 성적",
+    "target": "2. 신청 대상 및 이수 기준",
+    "action": "제출 서류 : 성적증명서 1부(지정 교과목 수강 내역 확인용)",
+    "deadline": "- 신청 마감 : 2027. 1. 17.(일)까지",
+    "summary": "제출 서류 : 성적증명서 1부(지정 교과목 수강 내역 확인용) / - 신청 마감 : 2027. 1. 17.(일)까지",
+    "body_loaded": true
+  },
+  {
     "id": "https://ace.pusan.ac.kr/bbs/cse/2055/1495441/artclView.do?layout=unknown",
     "title": "[졸업] 2026학년도 전기( 27.2월) 학사학위취득 유예 시행 계획 알림(~2/1 17시 신청)}",
     "link": "https://ace.pusan.ac.kr/bbs/cse/2055/1495441/artclView.do?layout=unknown",
@@ -1284,19 +1297,6 @@
     "action": "원문 확인 필요",
     "deadline": "본문에서 명확히 찾지 못함",
     "summary": "fnctId=bbs,fnctNo=2055",
-    "body_loaded": true
-  },
-  {
-    "id": "https://cse.pusan.ac.kr/bbs/cse/2055/1472996/artclView.do?layout=unknown",
-    "title": "SW중심대학 2026 SW인재페스티벌 참가자(참관)모집 및 경비 지원 안내 (~11.24)}",
-    "link": "https://cse.pusan.ac.kr/bbs/cse/2055/1472996/artclView.do?layout=unknown",
-    "published_at": "2026-11-13 19:17:50.783",
-    "relevance": "보통",
-    "reason": "학부생 공통 가능성: 학부생, 경진대회, 행사",
-    "target": "ㅇ 모집대상 : 부산대학교 정보컴퓨터공학부 학부생",
-    "action": "[지원 절차] 아래의 서류들을 확인 후 참가 전후에 메일로 제출 바랍니다.",
-    "deadline": "ㅇ 모집기간 : ~ 2026.11.24.(화) 18:00까지",
-    "summary": "[지원 절차] 아래의 서류들을 확인 후 참가 전후에 메일로 제출 바랍니다. / ㅇ 모집기간 : ~ 2026.11.24.(화) 18:00까지",
     "body_loaded": true
   }
 ]
